@@ -78,23 +78,23 @@
         }
       },
       {
-        "title": "Sistema de Gestión Visual de Inventario",
-        "description": "Agilizar la localización, control y actualización de productos en el almacén de 'La Casa del Cielo Raso' superando los cuellos de botella logísticos tradicionales.",
-        "achievement": "Digitalicé el inventario integrando Firebase Realtime Database y diseñé una interfaz centrada en UX con reconocimiento visual interactivo, optimizando los tiempos de logística y control de stock físico.",
+        "title": "LCSR Inventory App (Android Full-Stack)",
+        "description": "Optimizar la logística, control de inventario en tiempo real y registro de ventas con facturación fiscal para el negocio local 'La Casa del Cielo Raso', migrando los apuntes manuales a una solución móvil nativa y robusta.",
+        "achievement": "Desarrollé una app nativa en Android con Java y XML, integrando Firebase Realtime Database y Firebase Authentication para seguridad de sesiones. Incorporé Cloudinary CDN para gestión multimedia optimizada y cálculos contables precisos mediante BigDecimal para el desglose fiscal en Ecuador.",
         "image": "/imagenes/miniaturasProyectos/LCSRMiniatura.png",
-        "demoUrl": "https://danilsmit.github.io/LCSR-Inventory/",
-        "repoUrl": "https://github.com/DanilsMIT/LCSR-Inventory.git",
+        "demoUrl": "https://github.com/DanilsMIT/LCSR-Inventory-Mobile",
+        "repoUrl": "https://github.com/DanilsMIT/LCSR-Inventory-Mobile.git",
         "technologies": [
-          "HTML5",
-          "CSS3",
-          "JavaScript",
+          "Android Nativo",
+          "Java",
+          "XML",
           "Firebase",
-          "POO",
-          "API REST"
+          "Cloudinary",
+          "Material Design"
         ],
         "buttons": {
           "repo": "Código Fuente",
-          "demo": "Ver Proyecto"
+          "demo": "Ver Repositorio"
         }
       },
       {
