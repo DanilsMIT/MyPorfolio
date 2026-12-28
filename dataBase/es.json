@@ -16,7 +16,7 @@
     "card1_title": "👥 Gestión Estratégica y Clientes",
     "card1_text": "Tengo experiencia liderando equipos principiantes, asignando roles estratégicos según sus capacidades. Mis años en ventas de materiales de construcción me permiten abrir charlas de confianza para comprender exactamente las necesidades de cada cliente.",
     "card2_title": "💻 Stack y Buenas Prácticas",
-    "card2_text_html": "En mis proyectos utilizo <strong>HTML5, CSS3, JavaScript (POO) y APIs REST</strong>. Para generar código escalable y organizado, aplico la metodología BEM, manipulación eficiente del DOM y clases, logrando un código limpio y reutilizable."
+    "card2_text_html": "En mis proyectos utilizo <strong>React, Node.js, Express.js, MongoDB</strong>. Para generar código escalable y organizado, aplico la metodología BEM, manipulación eficiente del DOM y clases, logrando un código limpio y reutilizable."
   },
   "projects": {
     "section_title": "Proyectos Destacados",

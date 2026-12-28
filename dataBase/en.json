@@ -25,8 +25,8 @@
     "list": [
       {
         "title": "News Explorer Full Stack",
-        "description": "Create a platform where users can search for real-time news and securely save their favorites, requiring seamless integration between an external API and a custom database.",
-        "achievement": "Designed a Node.js and Express architecture, securing critical routes with JWT and Helmet. Delivered a highly scalable, secure product with active DDoS and brute force attack prevention.",
+        "description": "Create a platform where users can search for news in real time and securely save their favorites, achieving seamless integration between an external API and a custom database (allow ~50s for server cold start).",
+        "achievement": "Designed an architecture using Node.js and Express, securing critical routes with JWT and Helmet. Delivered a functional, secure, and scalable product with active DDoS and brute-force attack prevention.",
         "image": "/imagenes/miniaturasProyectos/newsExplorerMiniatura.png",
         "demoUrl": "https://news-explorer-psi.vercel.app",
         "repoUrl": "https://github.com/DanilsMIT/news-explorer-frontend",
@@ -41,7 +41,7 @@
         ],
         "buttons": {
           "repo": "Source Code",
-          "demo": "Live Demo"
+          "demo": "View Project"
         }
       },
       {
