@@ -16,7 +16,7 @@
     "card1_title": "👥 Strategic & Client Management",
     "card1_text": "I have experience leading junior teams and assigning strategic roles based on their capabilities. My background in sales allows me to build trust and communicate effectively to deeply understand each client's specific needs.",
     "card2_title": "💻 Tech Stack & Best Practices",
-    "card2_text_html": "In my projects, I use <strong>HTML5, CSS3, JavaScript (OOP), and REST APIs</strong>. To ensure scalable and organized architecture, I apply the BEM methodology, efficient DOM manipulation, and class-based structures, resulting in clean and reusable code."
+    "card2_text_html": "In my projects, I use <strong>React, Node.js, Express.js, MongoDB</strong>. To ensure scalable and organized architecture, I apply the BEM methodology, efficient DOM manipulation, and class-based structures, resulting in clean and reusable code."
   },
   "projects": {
     "section_title": "Featured Projects",
