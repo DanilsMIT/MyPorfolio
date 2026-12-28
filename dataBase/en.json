@@ -78,25 +78,26 @@
         }
       },
       {
-        "title": "Visual Inventory Management System",
-        "description": "Streamline the location, tracking, and updating of products in the warehouse, overcoming traditional logistical bottlenecks.",
-        "achievement": "Digitized the inventory by integrating Firebase Realtime Database and designed a UX-centric interface with visual recognition, optimizing logistics and physical stock control times.",
+        "title": "LCSR Inventory App (Android Full-Stack)",
+        "description": "Create a platform where users can search for real-time news and securely save their favorites, requiring seamless integration between an external API and a custom database (allow ~50s for backend cold start).",
+        "achievement": "Developed a native Android application using Java and XML, integrating Firebase Realtime Database and Firebase Authentication for secure session management. Incorporated Cloudinary CDN for optimized media handling and accurate accounting calculations via BigDecimal for Ecuadorian tax breakdowns.",
         "image": "/imagenes/miniaturasProyectos/LCSRMiniatura.png",
-        "demoUrl": "https://danilsmit.github.io/LCSR-Inventory/",
-        "repoUrl": "https://github.com/DanilsMIT/LCSR-Inventory.git",
+        "demoUrl": "https://github.com/DanilsMIT/LCSR-Inventory-Mobile",
+        "repoUrl": "https://github.com/DanilsMIT/LCSR-Inventory-Mobile.git",
         "technologies": [
-          "HTML5",
-          "CSS3",
-          "JavaScript",
+          "Native Android",
+          "Java",
+          "XML",
           "Firebase",
-          "OOP",
-          "REST API"
+          "Cloudinary",
+          "Material Design"
         ],
         "buttons": {
           "repo": "Source Code",
-          "demo": "Live Demo"
+          "demo": "View Repository"
         }
       },
+
       {
         "title": "JavaScript 30 Days",
         "description": "Master the native browser ecosystem by building 30 dynamic mini-applications in 30 days without relying on external libraries.",

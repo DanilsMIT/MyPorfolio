@@ -25,7 +25,7 @@
     "list": [
       {
         "title": "News Explorer Full Stack",
-        "description": "Crear una plataforma donde los usuarios puedan buscar noticias en tiempo real y guardar sus favoritas de forma segura, requiriendo una integración fluida entre una API externa y una base de datos propia.",
+        "description": "Crear una plataforma donde los usuarios puedan buscar noticias en tiempo real y guardar sus favoritas de forma segura, logrando una integración fluida entre una API externa y una base de datos propia (esperar ~50s por el arranque en frío del servidor).",
         "achievement": "Diseñé una arquitectura en Node.js y Express, asegurando rutas críticas con JWT y Helmet. Entregué un producto funcional, seguro y escalable con prevención activa de ataques DDoS y fuerza bruta.",
         "image": "/imagenes/miniaturasProyectos/newsExplorerMiniatura.png",
         "demoUrl": "https://news-explorer-psi.vercel.app",
@@ -79,7 +79,7 @@
       },
       {
         "title": "LCSR Inventory App (Android Full-Stack)",
-        "description": "Optimizar la logística, control de inventario en tiempo real y registro de ventas con facturación fiscal para el negocio local 'La Casa del Cielo Raso', migrando los apuntes manuales a una solución móvil nativa y robusta.",
+        "description": "Guiando a Gemini Pro, construi una app móbil en producción. Optimiza la logística, control de inventario en tiempo real y registro de ventas con facturación fiscal para el negocio local 'La Casa del Cielo Raso', migrando los apuntes manuales a una solución móvil nativa y robusta.",
         "achievement": "Desarrollé una app nativa en Android con Java y XML, integrando Firebase Realtime Database y Firebase Authentication para seguridad de sesiones. Incorporé Cloudinary CDN para gestión multimedia optimizada y cálculos contables precisos mediante BigDecimal para el desglose fiscal en Ecuador.",
         "image": "/imagenes/miniaturasProyectos/LCSRMiniatura.png",
         "demoUrl": "https://github.com/DanilsMIT/LCSR-Inventory-Mobile",
